@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Facebook Post</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        background-color: #f0f2f5;
+        padding: 10px;
+      }
+
+      main {
+        width: 100%;
+        max-width: 500px;
+      }
+
+      .post {
+        overflow: hidden;
+        background-color: #ffffff;
+        border: 1px solid #d8dadf;
+        border-radius: 4px;
+        box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12);
+      }
+
+      .post-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 12px 14px 6px;
+      }
+
+      .profile {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+      }
+
+      .profile img {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+
+      .profile-info h2 {
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        color: #1c1e21;
+        font-size: 15px;
+        line-height: 1.2;
+      }
+
+      .verified {
+        width: 10px;
+        height: 10px;
+        display: inline-block;
+        background-color: #1877f2;
+        border-radius: 50%;
+      }
+
+      .profile-info p {
+        color: #65676b;
+        font-size: 12px;
+        line-height: 1.2;
+      }
+
+      .post-actions {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .menu,
+      .close {
+        border: none;
+        background: none;
+        color: #65676b;
+        font-size: 22px;
+        line-height: 1;
+        cursor: pointer;
+      }
+
+      .close {
+        font-size: 26px;
+      }
+
+      .caption {
+        padding: 0 14px 10px;
+        color: #1c1e21;
+        font-size: 14px;
+        line-height: 1.35;
+      }
+
+      .post-image {
+        display: block;
+        width: 100%;
+        height: 500px;
+        object-fit: cover;
+      }
+
+      .link-preview {
+        padding: 10px 14px;
+        background-color: #f0f2f5;
+        border-bottom: 1px solid #dadde1;
+      }
+
+      .link-preview small {
+        display: block;
+        color: #65676b;
+        font-size: 11px;
+        font-weight: 700;
+        text-transform: uppercase;
+      }
+
+      .link-preview strong {
+        display: block;
+        margin-top: 2px;
+        color: #1c1e21;
+        font-size: 14px;
+      }
+
+      .link-preview p {
+        margin-top: 2px;
+        color: #65676b;
+        font-size: 12px;
+      }
+
+      .reaction {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 9px 14px;
+        color: #65676b;
+        font-size: 13px;
+      }
+
+      .left-reaction {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .reaction-icons {
+        letter-spacing: -4px;
+      }
+
+      .right-reaction {
+        display: flex;
+        gap: 12px;
+      }
+
+      .post-footer {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        border-top: 1px solid #dadde1;
+        margin: 0 14px;
+        padding: 3px 0;
+      }
+
+      .post-footer button {
+        height: 38px;
+        border: none;
+        background: none;
+        color: #65676b;
+        font-size: 14px;
+        font-weight: 700;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+
+  <body>
+    <main>
+      <article class="post">
+        <header class="post-header">
+          <div class="profile">
+            <img src="sunflower.jpg" alt="Sunflower profile" />
+
+            <section class="profile-info">
+              <h2>Sunflower Garden <span class="verified"></span></h2>
+              <p>Sponsored &middot; Public</p>
+            </section>
+          </div>
+
+          <div class="post-actions">
+            <button class="menu">...</button>
+            <button class="close">&times;</button>
+          </div>
+        </header>
+
+        <section class="post-content">
+          <p class="caption">
+            Start your day with a bright sunflower and a little sunshine.
+            Beautiful moments can grow from simple things.
+          </p>
+
+          <img class="post-image" src="sunflower.jpg" alt="Sunflower" />
+
+          <div class="link-preview">
+            <small>sunflower garden</small>
+            <strong>Fresh sunflower photo for today</strong>
+            <p>Enjoy the warm yellow petals and peaceful garden view.</p>
+          </div>
+        </section>
+
+        <section class="reaction">
+          <div class="left-reaction">
+            <span class="reaction-icons">👍 ❤️ 😊</span>
+            <span>2.4K</span>
+          </div>
+
+          <div class="right-reaction">
+            <span>103 Comments</span>
+            <span>45 Shares</span>
+          </div>
+        </section>
+
+        <footer class="post-footer">
+          <button>👍 Like</button>
+          <button>💬 Comment</button>
+          <button>↗ Share</button>
+        </footer>
+      </article>
+    </main>
+  </body>
+</html>
